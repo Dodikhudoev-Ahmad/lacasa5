@@ -1,0 +1,14 @@
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/bin/Debug/net10.0/HomeTask
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/bin/Debug/net10.0/HomeTask.deps.json
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/bin/Debug/net10.0/HomeTask.runtimeconfig.json
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/bin/Debug/net10.0/HomeTask.dll
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/bin/Debug/net10.0/HomeTask.pdb
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/obj/Debug/net10.0/HomeTask.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/obj/Debug/net10.0/HomeTask.AssemblyInfoInputs.cache
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/obj/Debug/net10.0/HomeTask.AssemblyInfo.cs
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/obj/Debug/net10.0/HomeTask.csproj.CoreCompileInputs.cache
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/obj/Debug/net10.0/HomeTask.dll
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/obj/Debug/net10.0/refint/HomeTask.dll
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/obj/Debug/net10.0/HomeTask.pdb
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/obj/Debug/net10.0/HomeTask.genruntimeconfig.cache
+/Users/burble/Desktop/Ahmad/C#/month2/week4/lesson1/HomeTask/obj/Debug/net10.0/ref/HomeTask.dll
